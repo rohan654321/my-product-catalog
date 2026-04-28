@@ -1,0 +1,174 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "itemname": "Kia Sonet",
+      "slug": "kia-sonet",
+      "category": "Cars",
+      "image": "https://stimg.cardekho.com/images/car-images/930x620/Kia/Sonet/9783/1705386619542/222_Pewter-Olive_33382d.jpg",
+      "itemprops": [
+        { "label": "Color", "value": "Pewter Olive" },
+        { "label": "Engine", "value": "1.2L Kappa" },
+        { "label": "RPM", "value": "6000" },
+        { "label": "Capacity", "value": "5 Seater" }
+      ],
+      "description": "The Kia Sonet is a compact SUV that combines style with performance. Featuring a powerful 1.2L Kappa engine and modern design.",
+      "price": 18999,
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "itemname": "iPhone 16 Pro",
+      "slug": "iphone-16-pro",
+      "category": "Phones",
+      "image": "https://images.unsplash.com/photo-1726732970014-f2df88c87dd3?q=80&w=1032&auto=format&fit=crop",
+      "itemprops": [
+        { "label": "Lens Type", "value": "Tetraprism Telephoto" },
+        { "label": "Screen Size", "value": "6.3-inch" },
+        { "label": "Battery", "value": "3577 mAh" },
+        { "label": "Chip", "value": "A18 Pro" }
+      ],
+      "description": "The latest iPhone with advanced camera system, powerful A18 Pro chip, and stunning display. Experience next-level smartphone technology.",
+      "price": 1099,
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "itemname": "Tesla Model 3",
+      "slug": "tesla-model-3",
+      "category": "Cars",
+      "image": "https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Model-3-Main-Hero-Desktop-LHD.jpg",
+      "itemprops": [
+        { "label": "Range", "value": "341 miles" },
+        { "label": "0-60 mph", "value": "5.8s" },
+        { "label": "Top Speed", "value": "125 mph" },
+        { "label": "Drivetrain", "value": "All-Wheel Drive" }
+      ],
+      "description": "Electric vehicle with exceptional range, autopilot capabilities, and minimalist design. The future of driving is here.",
+      "price": 42990,
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "itemname": "MacBook Pro M3",
+      "slug": "macbook-pro-m3",
+      "category": "Computers",
+      "image": "https://images.unsplash.com/photo-1724859234679-964acf07b126?q=80&w=870&auto=format&fit=crop",
+      "itemprops": [
+        { "label": "Processor", "value": "Apple M3 Max" },
+        { "label": "RAM", "value": "36GB" },
+        { "label": "Display", "value": "Liquid Retina XDR" },
+        { "label": "Storage", "value": "1TB SSD" }
+      ],
+      "description": "Ultimate professional laptop with M3 Max chip, stunning display, and all-day battery life.",
+      "price": 2499,
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "itemname": "Ducati Panigale V4",
+      "slug": "ducati-panigale-v4",
+      "category": "Bikes",
+      "image": "https://images.ctfassets.net/x7j9qwvpvr5s/43adRuY33iuCayAyMy3wTw/5545b174f876fc95ffcfff3d643c4d23/Ducati-MY25-Panigale-V4-overview-carousel-hero-link-1600x650-01.jpg",
+      "itemprops": [
+        { "label": "Type", "value": "Superbike" },
+        { "label": "Displacement", "value": "1,103 cc" },
+        { "label": "Max Power", "value": "214 hp" },
+        { "label": "Weight", "value": "187 kg" }
+      ],
+      "description": "Italian masterpiece of engineering. The Panigale V4 delivers race-winning performance on both track and road.",
+      "price": 27995,
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "itemname": "Samsung S24 Ultra",
+      "slug": "samsung-s24-ultra",
+      "category": "Phones",
+      "image": "https://images.samsung.com/in/smartphones/galaxy-s24-ultra/images/galaxy-s24-ultra-highlights-color-carousel-exclusive.jpg",
+      "itemprops": [
+        { "label": "Zoom", "value": "100x Space Zoom" },
+        { "label": "Stylus", "value": "S-Pen Included" },
+        { "label": "Display", "value": "6.8-inch Dynamic AMOLED" },
+        { "label": "AI Features", "value": "Galaxy AI" }
+      ],
+      "description": "The ultimate Android smartphone with revolutionary AI features, incredible camera zoom, and built-in S-Pen.",
+      "price": 1299,
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": 7,
+      "itemname": "Royal Enfield Himalayan",
+      "slug": "royal-enfield-himalayan",
+      "category": "Bikes",
+      "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-450/gma/gma-himalayan.webp",
+      "itemprops": [
+        { "label": "Engine", "value": "Sherpa 450" },
+        { "label": "Weight", "value": "196 kg" },
+        { "label": "Seat Height", "value": "825mm" },
+        { "label": "Fuel Tank", "value": "17L" }
+      ],
+      "description": "Adventure touring motorcycle built for the toughest terrains. Perfect for long rides and off-road exploration.",
+      "price": 5899,
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "itemname": "Dell XPS 15",
+      "slug": "dell-xps-15",
+      "category": "Computers",
+      "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-15-9530/media-gallery/touch-black/notebook-xps-15-9530-t-black-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=402&wid=677&qlt=100,1&resMode=sharp2&size=677,402&chrss=full",
+      "itemprops": [
+        { "label": "GPU", "value": "RTX 4050" },
+        { "label": "Chassis", "value": "CNC Aluminum" },
+        { "label": "Screen", "value": "15.6-inch OLED" },
+        { "label": "CPU", "value": "Intel i9-13900H" }
+      ],
+      "description": "Premium laptop with infinity edge display, powerful performance, and stunning build quality.",
+      "price": 1899,
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "itemname": "Hyundai Tucson",
+      "slug": "hyundai-tucson",
+      "category": "Cars",
+      "image": "https://stimg.cardekho.com/images/carexteriorimages/630x420/Hyundai/Tucson/10133/1762431617294/front-left-side-47.jpg",
+      "itemprops": [
+        { "label": "AWD", "value": "Yes" },
+        { "label": "Engine", "value": "2.5L 4-Cylinder" },
+        { "label": "MPG", "value": "28 Combined" },
+        { "label": "Seating", "value": "5 Passengers" }
+      ],
+      "description": "Stylish SUV with advanced safety features, comfortable interior, and impressive fuel efficiency.",
+      "price": 27900,
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": 10,
+      "itemname": "Google Pixel 9",
+      "slug": "google-pixel-9",
+      "category": "Phones",
+      "image": "https://images.unsplash.com/photo-1727132528094-117c9dceb047?q=80&w=1031&auto=format&fit=crop",
+      "itemprops": [
+        { "label": "Chip", "value": "Tensor G4" },
+        { "label": "Camera", "value": "50MP Main" },
+        { "label": "AI", "value": "Gemini Nano" },
+        { "label": "Display", "value": "6.2-inch Actua" }
+      ],
+      "description": "Pure Android experience with best-in-class camera, Google AI integration, and 7 years of updates.",
+      "price": 799,
+      "rating": 4.7,
+      "inStock": true
+    }
+  ]
+}
