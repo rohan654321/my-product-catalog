@@ -2,10 +2,11 @@
 
 import { useParams, notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image'; // Add this import
 import { useState } from 'react';
 import productsData from '@/data/products.json';
 import { 
-  ArrowLeft, 
+  // ArrowLeft is removed since it's not used
   ShoppingCart, 
   Heart, 
   Share2, 
@@ -75,9 +76,12 @@ export default function ProductDetailPage() {
           {/* Image Gallery */}
           <div className="space-y-4">
             <div className="relative rounded-2xl overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200 shadow-xl group">
-              <img
+              {/* Fix: Replace img with Image component */}
+              <Image
                 src={product.image}
                 alt={product.itemname}
+                width={800}
+                height={600}
                 className="w-full h-auto object-cover rounded-2xl transition-transform duration-500 group-hover:scale-105"
               />
               {!product.inStock && (
@@ -368,10 +372,13 @@ Whether you're a professional or an enthusiast, the ${product.itemname} delivers
               {relatedProducts.map(related => (
                 <Link href={`/product/${related.id}`} key={related.id}>
                   <div className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
-                    <div className="h-48 overflow-hidden bg-gray-100">
-                      <img 
+                    <div className="relative h-48 overflow-hidden bg-gray-100">
+                      {/* Fix: Replace img with Image component */}
+                      <Image 
                         src={related.image} 
                         alt={related.itemname} 
+                        width={400}
+                        height={300}
                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                       />
                     </div>

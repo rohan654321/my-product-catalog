@@ -1,10 +1,12 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import productsData from '@/data/products.json';
-import { Package, ArrowRight, Cpu, Headphones, Home, Watch, Laptop, Smartphone } from 'lucide-react';
+import { Package, ArrowRight, Cpu, Headphones, Home, Watch, Laptop, Smartphone, LucideIcon } from 'lucide-react';
 
-const categoryIcons: Record<string, any> = {
+// Fix: Replace 'any' with proper LucideIcon type
+const categoryIcons: Record<string, LucideIcon> = {
   'Electronics': Cpu,
   'Audio': Headphones,
   'Home': Home,
@@ -54,9 +56,11 @@ export default function CategoriesPage() {
                 <div className="relative bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 overflow-hidden">
                   {/* Preview Image */}
                   <div className="relative h-48 overflow-hidden">
-                    <img
+                    <Image
                       src={firstProduct?.image || 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=500&h=300&fit=crop'}
                       alt={category.name}
+                      width={500}
+                      height={300}
                       className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />

@@ -3,12 +3,12 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, ShoppingBag, Home, Grid, Info, Phone, Heart, User, Search } from 'lucide-react';
+import { Menu, X, ShoppingBag, Home, Grid, Info, Phone, Heart, User } from 'lucide-react'; // Removed Search
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
-  const [cartCount, setCartCount] = useState(3);
+  const [cartCount] = useState(3); // Removed setCartCount since it's not used
   const pathname = usePathname();
 
   useEffect(() => {

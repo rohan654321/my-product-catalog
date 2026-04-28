@@ -1,6 +1,7 @@
 'use client';
 
-import { Award, Users, Zap, Heart, Globe, Lightbulb, TrendingUp, Shield, Truck, Clock } from 'lucide-react';
+import { Award, Users, Zap, Heart, Globe, Lightbulb, Clock } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 const stats = [
@@ -132,9 +133,11 @@ export default function AboutPage() {
             {team.map((member, index) => (
               <div key={index} className="text-center group">
                 <div className="relative w-32 h-32 mx-auto mb-4">
-                  <img
+                  <Image
                     src={member.image}
                     alt={member.name}
+                    width={150}
+                    height={150}
                     className="w-full h-full rounded-full object-cover border-4 border-indigo-100 group-hover:border-indigo-500 transition-all duration-300"
                   />
                 </div>

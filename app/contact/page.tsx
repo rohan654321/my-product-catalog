@@ -31,7 +31,7 @@ const contactMethods = [
   {
     icon: Clock,
     title: 'Business Hours',
-    description: 'We\'re here when you need us.',
+    description: 'We&apos;re here when you need us.', // Fixed: Using HTML entity
     contact: 'Mon - Fri: 9am - 6pm EST',
     link: '#',
     color: 'from-orange-500 to-red-500'
@@ -70,7 +70,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500 text-white">
         <div className="container-custom relative py-20 lg:py-24 text-center">
-          <h1 className="text-5xl lg:text-6xl font-bold mb-6">We'd Love to Hear from You</h1>
+          <h1 className="text-5xl lg:text-6xl font-bold mb-6">We&apos;d Love to Hear from You</h1>
           <p className="text-xl text-white/90 max-w-2xl mx-auto">
             Have questions, feedback, or just want to say hello? Get in touch with our friendly team.
           </p>
@@ -157,7 +157,7 @@ export default function ContactPage() {
                     required
                     rows={5}
                     className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition-all resize-none"
-                    placeholder="Tell us what's on your mind..."
+                    placeholder="Tell us what&apos;s on your mind..."
                   />
                 </div>
                 <button

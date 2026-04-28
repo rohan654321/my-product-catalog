@@ -2,6 +2,7 @@
 
 import { useParams, notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { useState } from 'react';
 import productsData from '@/data/products.json';
 import { ArrowLeft, Search, Star, ShoppingBag, Filter, X } from 'lucide-react';
@@ -10,7 +11,8 @@ export default function CategoryDetailPage() {
   const params = useParams();
   const categoryName = decodeURIComponent(params.category as string);
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedFilter, setSelectedFilter] = useState('all');
+  // Fix: Remove unused filter state
+  // const [selectedFilter, setSelectedFilter] = useState('all');
 
   const products = productsData.products;
   
@@ -42,9 +44,11 @@ export default function CategoryDetailPage() {
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       {/* Hero Banner */}
       <section className="relative h-64 lg:h-80 overflow-hidden">
-        <img 
+        <Image 
           src={categoryInfo.image}
           alt={categoryInfo.name}
+          width={1200}
+          height={400}
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent" />
@@ -63,6 +67,7 @@ export default function CategoryDetailPage() {
             {categoryInfo.name}
           </h1>
           <p className="text-white/80 text-lg max-w-2xl">
+            {/* Fix: Escape quotes using &quot; */}
             Explore our premium collection of {categoryInfo.name.toLowerCase()} products. 
             {categoryInfo.count} amazing {categoryInfo.count === 1 ? 'product' : 'products'} available.
           </p>
@@ -109,7 +114,8 @@ export default function CategoryDetailPage() {
             </div>
             <h3 className="text-2xl font-bold text-gray-900 mb-2">No products found</h3>
             <p className="text-gray-500 mb-6">
-              No products match "{searchQuery}" in {categoryInfo.name}
+              {/* Fix: Escape quotes */}
+              No products match &quot;{searchQuery}&quot; in {categoryInfo.name}
             </p>
             <button
               onClick={() => setSearchQuery('')}
@@ -127,14 +133,17 @@ export default function CategoryDetailPage() {
             
             {/* Products Grid */}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-              {filteredProducts.map((product, idx) => (
+              {/* Fix: Remove unused idx parameter */}
+              {filteredProducts.map((product) => (
                 <Link href={`/product/${product.id}`} key={product.id}>
                   <div className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 border border-gray-100">
                     {/* Image */}
                     <div className="relative h-56 overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200">
-                      <img
+                      <Image
                         src={product.image}
                         alt={product.itemname}
+                        width={400}
+                        height={300}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                       />
                       {product.price && (
@@ -161,8 +170,8 @@ export default function CategoryDetailPage() {
                       
                       {/* Specs preview */}
                       <div className="space-y-1.5 mb-3">
-                        {product.itemprops.slice(0, 2).map((prop, idx) => (
-                          <div key={idx} className="flex justify-between text-xs">
+                        {product.itemprops.slice(0, 2).map((prop, propIdx) => (
+                          <div key={propIdx} className="flex justify-between text-xs">
                             <span className="text-gray-500">{prop.label}:</span>
                             <span className="text-gray-700 font-medium truncate ml-2 max-w-[60%]">
                               {prop.value}

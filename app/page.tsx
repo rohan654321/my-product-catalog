@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
+import Image from 'next/image'; // Add this import
 import productsData from '@/data/products.json';
 import { Search, Filter, X, ChevronRight, Sparkles, TrendingUp, Star } from 'lucide-react';
 
@@ -110,13 +111,17 @@ export default function HomePage() {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {featuredProducts.map((product, idx) => (
+          {/* Fix: Remove unused idx parameter */}
+          {featuredProducts.map((product) => (
             <Link href={`/product/${product.id}`} key={product.id}>
               <div className="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
                 <div className="relative h-64 overflow-hidden">
-                  <img 
+                  {/* Fix: Replace img with Image component */}
+                  <Image 
                     src={product.image} 
                     alt={product.itemname}
+                    width={400}
+                    height={300}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -195,7 +200,8 @@ export default function HomePage() {
               <Search className="w-10 h-10 text-gray-400" />
             </div>
             <h3 className="text-2xl font-bold text-gray-900 mb-2">No products found</h3>
-            <p className="text-gray-500">Try adjusting your search or filter to find what you're looking for.</p>
+            {/* Fix: Escape apostrophe in "you're" */}
+            <p className="text-gray-500">Try adjusting your search or filter to find what you&apos;re looking for.</p>
             <button
               onClick={() => { setSearchQuery(''); setSelectedCategory('all'); }}
               className="mt-6 px-6 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition-colors"
@@ -220,14 +226,18 @@ export default function HomePage() {
               </div>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 lg:gap-8">
-                {items.map((item, idx) => (
+                {/* Fix: Remove unused idx parameter */}
+                {items.map((item) => (
                   <Link href={`/product/${item.id}`} key={item.id}>
                     <div className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 hover:border-indigo-200 border border-transparent">
                       {/* Image Container */}
                       <div className="relative h-56 overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200">
-                        <img
+                        {/* Fix: Replace img with Image component */}
+                        <Image
                           src={item.image}
                           alt={item.itemname}
+                          width={400}
+                          height={300}
                           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                         {!item.inStock && (
@@ -253,8 +263,8 @@ export default function HomePage() {
                         
                         {/* Specs preview */}
                         <div className="space-y-1.5 mb-3">
-                          {item.itemprops.slice(0, 2).map((prop, idx) => (
-                            <div key={idx} className="flex justify-between text-xs">
+                          {item.itemprops.slice(0, 2).map((prop, propIdx) => (
+                            <div key={propIdx} className="flex justify-between text-xs">
                               <span className="text-gray-500">{prop.label}:</span>
                               <span className="text-gray-700 font-medium truncate ml-2 max-w-[60%]">
                                 {prop.value}
